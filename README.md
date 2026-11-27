@@ -22,7 +22,7 @@ Si vous utilisez l'application Alarme Somfy:
 
 ## Solution n°2
 - Configurez un serveur VPN afin d'éaccéder à vos appareils locaux à distance. Cette solution est payante sauf si vous êtes chez Free par example.
-### Je détaille la procédure pour les personnes ayant une Freebox. Cette procédure doit être sensiblement identique pour les autres opérateurs de fibre (à vous de l'adpater)
+### Je détaille la procédure pour les personnes ayant une Freebox. Cette procédure devrait être sensiblement identique pour les autres opérateurs de fibre (à vous de l'adpater)
 - Accédez à votre interface de gestion Freebox en tapant 192.168.1.254 dans votre navigateur, depuis un ordinateur connecté au WiFi de votre Freebox.
 - Saisissez vos identifiants Freebox.
 - Cliquez sur mode avancé en haut, puis sur l'icône "Serveur VPN".
