@@ -21,17 +21,17 @@ Si vous utilisez l'application Alarme Somfy:
 #### Attention, ne cochez pas l'otion "Connexion rapide"
 
 ## Solution n°2
-Configurez un serveur VPN afin d'éaccéder à vos appaereils locaux à distance.
-Cette solution est payante sauf si vous êtes chez Free.
-Accédez à votre interface de gestion Freebox en tapant 192.168.1.254 dans votre navigateur, depuis un ordinateur connecté au WiFi de votre Freebox
-Saisissez vos identifiants Freebox
-Cliquez sur mode avancé en haut, puis sur l'icône "Serveur VPN".
-Dans la partie "Configuration", cliquez sur "Utilisateurs", puis sur "+ Ajouter un utilisateur" 
-• Login : Saissiez un nom d'utisateur
-• Typed de serveur: Wireguard
-IP fixe: IP dynamique
-Mot de passe: Saisissez un mot de passe
-Dans la partie "Configuration", cliquez sur "Wireguard"
+- Configurez un serveur VPN afin d'éaccéder à vos appareils locaux à distance. Cette solution est payante sauf si vous êtes chez Free par example.
+  ### Je détaille la procédure pour les personnes ayant une Freebox. Cette procédure doit être sensiblement identique pour les autres opérateurs de fibre (à vous de l'adpater)
+- Accédez à votre interface de gestion Freebox en tapant 192.168.1.254 dans votre navigateur, depuis un ordinateur connecté au WiFi de votre Freebox.
+- Saisissez vos identifiants Freebox.
+- Cliquez sur mode avancé en haut, puis sur l'icône "Serveur VPN".
+- Dans la partie "Configuration", cliquez sur "Utilisateurs", puis sur "+ Ajouter un utilisateur" 
+#### Login : Saissiez un nom d'utisateur
+#### Type de serveur: Wireguard
+#### IP fixe: IP dynamique
+#### Mot de passe: Saisissez un mot de passe
+- Dans la partie "Configuration", cliquez sur "Wireguard"
 Cocher la case "Activer", ne touchez pas aux numéros de Port et MTU.
 Dans la partie "Fichiers de configuration", photographiez le QR code.
 Installez Wireguard sur votre téléphone
