@@ -27,14 +27,14 @@ Si vous utilisez l'application Alarme Somfy:
 - Saisissez vos identifiants Freebox.
 - Cliquez sur mode avancé en haut, puis sur l'icône "Serveur VPN".
 - Dans la partie "Configuration", cliquez sur "Utilisateurs", puis sur "+ Ajouter un utilisateur" 
-#### Login : Saissiez un nom d'utisateur
-#### Type de serveur: Wireguard
-#### IP fixe: IP dynamique
-#### Mot de passe: Saisissez un mot de passe
+- Login : Saissiez un nom d'utisateur
+- Type de serveur: Wireguard
+- IP fixe: IP dynamique
+- Mot de passe: Saisissez un mot de passe
 - Dans la partie "Configuration", cliquez sur "Wireguard"
-Cocher la case "Activer", ne touchez pas aux numéros de Port et MTU.
-Dans la partie "Fichiers de configuration", photographiez le QR code.
-Installez Wireguard sur votre téléphone
-Ouvrez Wireguard, cliquez sur le bouton "+", puis cliquez sur "Créer à partir d'un code QR"
-Scannez le code QR, la configuration est faite.
-Lancez le VPN, et saisissez l'adress IP de votre centrale dans le navigateur pour accéder à la cponsoel de gestion Somfy.
+- Cocher la case "Activer", ne touchez pas aux numéros de Port et MTU.
+- Dans la partie "Fichiers de configuration", photographiez le QR code.
+- Installez Wireguard sur votre téléphone
+- Ouvrez Wireguard, cliquez sur le bouton "+", puis cliquez sur "Créer à partir d'un code QR"
+- Scannez le code QR, la configuration est faite.
+- Lancez le VPN, et saisissez l'adress IP de votre centrale dans le navigateur pour accéder à la cponsoel de gestion Somfy.
